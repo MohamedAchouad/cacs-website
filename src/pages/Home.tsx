@@ -5,7 +5,6 @@ import Services from "../sections/Services/ServicesSection";
 import AfricaBusinessDay from "../sections/AfricaBusinessDay/AfricaBusinessDay";
 import Partners from "../sections/Partners/PartnersSection";
 import CTA from "../sections/CTA/CTA";
-import Footer from "../sections/Footer/Footer";
 
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
@@ -35,7 +34,6 @@ const Home = () => {
       <AfricaBusinessDay />
       <Partners />
       <CTA />
-      <Footer />
     </>
   );
 };

@@ -2,8 +2,6 @@ import { useParams, Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowLeft } from "lucide-react";
 
-import Header from "../components/layout/Header";
-import Footer from "../sections/Footer/Footer";
 
 import { events } from "../sections/Events/Event";
 
@@ -17,21 +15,17 @@ const EventDetails = () => {
     if (!event) {
         return (
             <>
-                <Header />
                 <div className="flex min-h-screen items-center justify-center">
                     <h2 className="text-3xl font-bold">
                         Événement introuvable
                     </h2>
                 </div>
-                <Footer />
             </>
         );
     }
 
     return (
         <>
-            <Header />
-
             {/* Hero */}
 
             <section className="relative h-[550px] overflow-hidden">
@@ -110,7 +104,6 @@ const EventDetails = () => {
 
             </section>
 
-            <Footer />
 
         </>
     );
